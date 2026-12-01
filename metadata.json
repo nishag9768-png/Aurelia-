@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia",
+  "description": "An editorial luxury social platform for curated visual storytelling, creator studio, stories, real-time messaging, and AI-assisted curation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

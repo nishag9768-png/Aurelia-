@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Aurelia</string>
+    <string name="brand_tagline">Curated Social Atelier</string>
+    <string name="sign_in_with_google">Continue with Google</string>
+    <string name="auth_subtitle">An editorial circle for visual storytelling, creator patronage, and unhurried dialogue.</string>
+    <string name="auth_security_note">Secured with Google Identity, App Check attestation, and zero-trust data isolation.</string>
+    <string name="nav_feed">Feed</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_messages">Atelier</string>
+    <string name="nav_profile">Profile</string>
+</resources>
